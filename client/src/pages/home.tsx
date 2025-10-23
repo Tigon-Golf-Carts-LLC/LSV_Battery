@@ -225,7 +225,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Choose TIGON Section */}
+      {/* Why Choose Low Speed Vehicle Batteries Section */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">

@@ -272,7 +272,7 @@ export default function Products() {
                 <div className="bg-tigon-red/10 p-4 rounded-lg text-center">
                   <h4 className="font-semibold text-tigon-red mb-2">Need Expert Help?</h4>
                   <p className="text-sm text-gray-600 mb-3">
-                    Talk to our TIGON battery specialists for personalized recommendations.
+                    Talk to our LSV battery specialists for personalized recommendations.
                   </p>
                   <a href="tel:1-844-888-7732">
                     <Button size="sm" className="bg-tigon-red text-white hover:bg-blue-700 w-full text-xs px-3">
@@ -383,12 +383,12 @@ export default function Products() {
                 <Card className="p-6 max-w-lg mx-auto">
                   <h3 className="font-semibold mb-2">Looking for something specific?</h3>
                   <p className="text-gray-600 mb-4">
-                    Our TIGON battery experts can help you find the perfect match for your vehicle.
+                    Our LSV battery experts can help you find the perfect match for your vehicle.
                   </p>
                   <a href="tel:1-844-888-7732">
                     <Button className="bg-tigon-red text-white hover:bg-blue-700">
                       <Phone className="h-4 w-4 mr-2" />
-                      Call TIGON Experts: 1-844-888-7732
+                      Call LSV Battery Experts: 1-844-888-7732
                     </Button>
                   </a>
                 </Card>

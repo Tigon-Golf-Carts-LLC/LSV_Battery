@@ -164,17 +164,17 @@ export default function BatteryGuide() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="text-center">
             <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-              Complete TIGON Batteries Guide 2025
+              Complete Low Speed Vehicle Batteries Guide 2025
             </h1>
             <p className="text-xl text-gray-600 max-w-4xl mx-auto mb-8">
               Everything you need to know about Golf Cart Batteries, voltage configurations, 
-              technology options, and maintenance from TIGON Batteries experts.
+              technology options, and maintenance from Low Speed Vehicle Battery experts.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-888-7732">
                 <Button size="lg" className="bg-tigon-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
                   <Phone className="h-5 w-5 mr-2" />
-                  Call TIGON Experts: 1-844-888-7732
+                  Call LSV Battery Experts: 1-844-888-7732
                 </Button>
               </a>
               <Button size="lg" variant="outline" asChild>
@@ -556,7 +556,7 @@ export default function BatteryGuide() {
               <a href="tel:1-844-888-7732">
                 <Button size="lg" className="bg-tigon-orange text-white hover:bg-orange-600">
                   <Phone className="h-5 w-5 mr-2" />
-                  Call TIGON Experts: 1-844-888-7732
+                  Call LSV Battery Experts: 1-844-888-7732
                 </Button>
               </a>
               <Button size="lg" variant="outline" className="bg-white text-tigon-red hover:bg-gray-100" asChild>

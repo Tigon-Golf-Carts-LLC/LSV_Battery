@@ -15,8 +15,8 @@ import { useDocumentHead } from "@/hooks/use-document-head";
 export default function Home() {
   // Set SEO metadata
   useDocumentHead({
-    title: "Power Your Golf Cart with TIGON Batteries Reliability",
-    description: "Premium Golf Cart Batteries, LSV, NEV & MSV solutions from TIGON. 96+ professional-grade battery configurations with expert support. Call 1-844-888-7732.",
+    title: "Low Speed Vehicle Batteries - Premium LSV, Golf Cart, NEV & MSV Battery Solutions",
+    description: "Premium Low Speed Vehicle Batteries for LSV, Golf Carts, NEV & MSV. 96+ professional-grade battery configurations with expert support. Call 1-844-888-7732.",
     ogImage: "/hero-background.jpg",
     ogImageWidth: 1200,
     ogImageHeight: 630
@@ -41,7 +41,7 @@ export default function Home() {
     {
       name: "LSV Batteries",
       slug: "lsv",
-      description: "Low Speed Vehicle (LSV) Batteries designed for neighborhood transportation and utility applications.",
+      description: "Premium Low Speed Vehicle (LSV) Batteries designed for neighborhood transportation and utility applications. Industry-leading LSV battery solutions.",
       image: "/attached_assets/tigon-logo.png",
       icon: "🚗",
       count: 24
@@ -74,31 +74,31 @@ export default function Home() {
     {
       icon: Phone,
       title: "Expert Phone Support",
-      description: "Talk directly to TIGON battery specialists. Get personalized advice for your specific Golf Cart or electric vehicle needs.",
+      description: "Talk directly to Low Speed Vehicle Battery specialists. Get personalized advice for your specific LSV, Golf Cart or electric vehicle needs.",
       color: "tigon-green"
     },
     {
       icon: Truck,
       title: "Fast Nationwide Shipping",
-      description: "Quick delivery of TIGON Batteries across the country. Get your Golf Cart back on the course faster.",
+      description: "Quick delivery of Low Speed Vehicle Batteries across the country. Get your LSV or Golf Cart back on the road faster.",
       color: "tigon-orange"
     },
     {
       icon: Shield,
       title: "Industry-Leading Warranty",
-      description: "Comprehensive warranty coverage on all TIGON Golf Cart Batteries and electric vehicle battery solutions.",
+      description: "Comprehensive warranty coverage on all Low Speed Vehicle Batteries, Golf Cart Batteries and electric vehicle battery solutions.",
       color: "tigon-red"
     },
     {
       icon: GraduationCap,
       title: "Educational Resources",
-      description: "Comprehensive guides on Golf Cart Batteries, voltage systems, maintenance and installation from TIGON experts.",
+      description: "Comprehensive guides on Low Speed Vehicle Batteries, Golf Cart Batteries, voltage systems, maintenance and installation from LSV battery experts.",
       color: "tigon-green"
     },
     {
       icon: Wrench,
       title: "Professional Installation",
-      description: "Expert installation services and detailed guides ensure optimal performance of your TIGON battery system.",
+      description: "Expert installation services and detailed guides ensure optimal performance of your Low Speed Vehicle Battery system.",
       color: "tigon-orange"
     }
   ];
@@ -106,45 +106,45 @@ export default function Home() {
   const testimonials = [
     {
       rating: 5,
-      text: "TIGON Batteries transformed my golf cart performance! The 6V-225 Golf Cart Batteries have been running strong for 3 years. Excellent customer support when I called 1-844-888-7732.",
+      text: "Low Speed Vehicle Batteries transformed my golf cart performance! The 6V-225 Golf Cart Batteries have been running strong for 3 years. Excellent customer support when I called 1-844-888-7732.",
       author: "John Smith",
       title: "Golf Course Manager, Texas",
       initials: "JS"
     },
     {
       rating: 5,
-      text: "Outstanding LSV Batteries from TIGON! Perfect for our neighborhood electric vehicles. The phone support at 1-844-888-7732 helped us choose exactly what we needed.",
+      text: "Outstanding LSV Batteries from Low Speed Vehicle Batteries! Perfect for our neighborhood electric vehicles. The phone support at 1-844-888-7732 helped us choose exactly what we needed.",
       author: "Maria Rodriguez",
       title: "Fleet Manager, California",
       initials: "MR"
     },
     {
       rating: 5,
-      text: "TIGON's lithium Golf Cart Batteries are incredible! Extended range and fast charging. The expert advice I received when calling 1-844-888-7732 was invaluable.",
+      text: "Low Speed Vehicle Batteries' lithium solutions are incredible! Extended range and fast charging. The expert advice I received when calling 1-844-888-7732 was invaluable.",
       author: "Bob Kim",
-      title: "Golf Enthusiast, Florida",
+      title: "LSV Fleet Owner, Florida",
       initials: "BK"
     }
   ];
 
   const educationalContent = [
     {
-      title: "Complete Golf Cart Battery Guide 2025",
-      description: "Everything you need to know about Golf Cart Batteries: voltage configurations, TIGON Batteries options, maintenance tips and installation.",
+      title: "Complete Low Speed Vehicle Battery Guide 2025",
+      description: "Everything you need to know about Low Speed Vehicle Batteries: voltage configurations, LSV battery options, maintenance tips and installation.",
       readTime: "5 min read",
       category: "GUIDE",
       image: "/attached_assets/tigon-logo.png"
     },
     {
       title: "Understanding Battery Technologies",
-      description: "Compare Flooded Lead-Acid, AGM, Gel and Lithium technologies. TIGON Batteries explains pros, cons and best applications.",
+      description: "Compare Flooded Lead-Acid, AGM, Gel and Lithium technologies. Low Speed Vehicle Batteries explains pros, cons and best applications.",
       readTime: "8 min read",
       category: "TECHNICAL",
       image: "/attached_assets/tigon-logo.png"
     },
     {
-      title: "Vehicle-Specific Battery Requirements",
-      description: "Learn the power needs for Golf Carts, LSV, NEV & MSV applications. TIGON Batteries selection guide for each vehicle type.",
+      title: "LSV & Golf Cart Battery Requirements",
+      description: "Learn the power needs for LSV, Golf Carts, NEV & MSV applications. Low Speed Vehicle Batteries selection guide for each vehicle type.",
       readTime: "6 min read",
       category: "VEHICLES",
       image: "/attached_assets/tigon-logo.png"
@@ -162,10 +162,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-              TIGON Batteries for Every Electric Vehicle
+              Low Speed Vehicle Batteries for Every Electric Vehicle
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              From Golf Cart Batteries to specialized LSV, NEV & MSV solutions, TIGON Batteries offers the complete lineup for all your electric vehicle needs.
+              From premium LSV Batteries to Golf Cart Batteries and specialized NEV & MSV solutions, Low Speed Vehicle Batteries offers the complete lineup for all your electric vehicle needs.
             </p>
           </div>
 
@@ -174,7 +174,7 @@ export default function Home() {
               <Card key={category.slug} className="card-hover overflow-hidden border-2 border-transparent hover:border-tigon-red">
                 <img 
                   src={category.image}
-                  alt={`${category.name} by TIGON`}
+                  alt={`${category.name} by Low Speed Vehicle Batteries`}
                   className="w-full h-48 object-contain bg-gray-50" 
                 />
                 <CardContent className="p-6">
@@ -202,7 +202,7 @@ export default function Home() {
             <a href="tel:1-844-888-7732">
               <Button size="lg" className="bg-tigon-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
                 <Phone className="h-5 w-5 mr-2" />
-                Need Help Choosing? Call TIGON Battery Experts: 1-844-888-7732
+                Need Help Choosing? Call LSV Battery Experts: 1-844-888-7732
               </Button>
             </a>
           </div>
@@ -214,10 +214,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-              Find Your Perfect TIGON Battery Match
+              Find Your Perfect Low Speed Vehicle Battery Match
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our Battery Selector Quiz helps you choose the optimal battery from our complete lineup of 96+ Golf Cart, LSV, NEV & MSV battery configurations.
+              Our Battery Selector Quiz helps you choose the optimal low speed vehicle battery from our complete lineup of 96+ LSV, Golf Cart, NEV & MSV battery configurations.
             </p>
           </div>
 
@@ -230,10 +230,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-              Why Golf Cart Owners Choose TIGON Batteries
+              Why LSV & Golf Cart Owners Choose Low Speed Vehicle Batteries
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Over 10,000 customers trust TIGON Batteries for reliable Golf Cart, LSV, NEV & MSV power solutions. Here's why we're the industry leader.
+              Over 10,000 customers trust Low Speed Vehicle Batteries for reliable LSV, Golf Cart, NEV & MSV power solutions. Here's why we're the industry leader.
             </p>
           </div>
 
@@ -256,7 +256,7 @@ export default function Home() {
             <a href="tel:1-844-888-7732">
               <Button size="lg" className="bg-tigon-red text-white px-8 py-4 text-lg hover:bg-blue-700">
                 <Phone className="h-5 w-5 mr-2" />
-                Experience TIGON Excellence: Call 1-844-888-7732
+                Experience LSV Battery Excellence: Call 1-844-888-7732
               </Button>
             </a>
           </div>
@@ -268,10 +268,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-              Popular TIGON Battery Solutions
+              Popular Low Speed Vehicle Battery Solutions
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Top-selling Golf Cart Batteries and electric vehicle solutions trusted by thousands of customers nationwide.
+              Top-selling Low Speed Vehicle Batteries, LSV Batteries and Golf Cart Battery solutions trusted by thousands of customers nationwide.
             </p>
           </div>
 
@@ -307,10 +307,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-              TIGON Batteries Educational Resources
+              Low Speed Vehicle Batteries Educational Resources
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Learn everything about Golf Cart Batteries, electric vehicle power systems, and battery maintenance from TIGON Batteries experts.
+              Learn everything about Low Speed Vehicle Batteries, LSV Batteries, Golf Cart Batteries, and battery maintenance from our LSV battery experts.
             </p>
           </div>
 
@@ -351,7 +351,7 @@ export default function Home() {
             <a href="tel:1-844-888-7732">
               <Button size="lg" className="bg-tigon-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
                 <Phone className="h-5 w-5 mr-2" />
-                Still Have Questions? Call TIGON Experts: 1-844-888-7732
+                Still Have Questions? Call LSV Battery Experts: 1-844-888-7732
               </Button>
             </a>
           </div>
@@ -363,10 +363,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-              What Customers Say About TIGON Batteries
+              What Customers Say About Low Speed Vehicle Batteries
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Over 10,000 satisfied customers trust TIGON Batteries for their Golf Cart, LSV, NEV & MSV battery needs.
+              Over 10,000 satisfied customers trust Low Speed Vehicle Batteries for their LSV, Golf Cart, NEV & MSV battery needs.
             </p>
           </div>
 
@@ -404,7 +404,7 @@ export default function Home() {
               <CardContent className="p-0 text-center">
                 <div className="text-4xl font-bold text-tigon-red mb-2">10,000+</div>
                 <div className="text-xl font-semibold text-gray-900 mb-2">Satisfied Customers</div>
-                <div className="text-gray-600 mb-6">Trust TIGON Batteries for Golf Cart, LSV, NEV & MSV solutions nationwide</div>
+                <div className="text-gray-600 mb-6">Trust Low Speed Vehicle Batteries for LSV, Golf Cart, NEV & MSV solutions nationwide</div>
                 <a href="tel:1-844-888-7732">
                   <Button className="bg-tigon-red text-white px-8 py-3 hover:bg-blue-700">
                     <Phone className="h-4 w-4 mr-2" />
@@ -421,10 +421,10 @@ export default function Home() {
       <section className="py-16 bg-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl lg:text-4xl font-bold mb-4 text-gray-900">
-            Ready to Power Up with TIGON Batteries?
+            Ready to Power Up with Low Speed Vehicle Batteries?
           </h2>
           <p className="text-xl mb-8 text-gray-600 max-w-3xl mx-auto">
-            Get expert advice on Golf Cart Batteries, LSV, NEV & MSV solutions. Our battery specialists are standing by to help you choose from our complete lineup of 96+ configurations.
+            Get expert advice on Low Speed Vehicle Batteries, LSV Batteries, Golf Cart Batteries, NEV & MSV solutions. Our battery specialists are standing by to help you choose from our complete lineup of 96+ configurations.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-8">

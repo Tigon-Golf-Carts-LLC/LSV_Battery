@@ -11,13 +11,13 @@
   --card-foreground: hsl(210, 25%, 7.8431%);
   --popover: hsl(0, 0%, 100%);
   --popover-foreground: hsl(210, 25%, 7.8431%);
-  --primary: hsl(218, 80%, 40%);
+  --primary: hsl(205, 60%, 21%);
   --primary-foreground: hsl(0, 0%, 100%);
-  --secondary: hsl(157, 69%, 38%);
+  --secondary: hsl(90, 54%, 51%);
   --secondary-foreground: hsl(0, 0%, 100%);
   --muted: hsl(240, 1.9608%, 90%);
   --muted-foreground: hsl(210, 25%, 7.8431%);
-  --accent: hsl(38, 95%, 48%);
+  --accent: hsl(28, 87%, 62%);
   --accent-foreground: hsl(0, 0%, 100%);
   --destructive: hsl(356.3033, 90.5579%, 54.3137%);
   --destructive-foreground: hsl(0, 0%, 100%);
@@ -52,11 +52,11 @@
   --tracking-normal: 0em;
   --spacing: 0.25rem;
   
-  /* TIGON Brand Colors - Main color is RED #af1f31 */
+  /* LSV Batteries Brand Colors - Green #82c63e, Blue #163c57, Orange #f29849 */
   --tigon-red: hsl(351, 70%, 40%);
-  --tigon-blue: hsl(218, 80%, 40%);
-  --tigon-green: hsl(157, 69%, 38%);
-  --tigon-orange: hsl(38, 95%, 48%);
+  --tigon-blue: hsl(205, 60%, 21%);
+  --tigon-green: hsl(90, 54%, 51%);
+  --tigon-orange: hsl(28, 87%, 62%);
 }
 
 .dark {
@@ -66,13 +66,13 @@
   --card-foreground: hsl(0, 0%, 85.0980%);
   --popover: hsl(0, 0%, 0%);
   --popover-foreground: hsl(200, 6.6667%, 91.1765%);
-  --primary: hsl(218, 80%, 50%);
+  --primary: hsl(205, 60%, 30%);
   --primary-foreground: hsl(0, 0%, 100%);
-  --secondary: hsl(157, 69%, 48%);
+  --secondary: hsl(90, 54%, 60%);
   --secondary-foreground: hsl(0, 0%, 100%);
   --muted: hsl(0, 0%, 9.4118%);
   --muted-foreground: hsl(210, 3.3898%, 46.2745%);
-  --accent: hsl(38, 95%, 58%);
+  --accent: hsl(28, 87%, 70%);
   --accent-foreground: hsl(0, 0%, 100%);
   --destructive: hsl(356.3033, 90.5579%, 54.3137%);
   --destructive-foreground: hsl(0, 0%, 100%);

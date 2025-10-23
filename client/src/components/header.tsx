@@ -46,11 +46,11 @@ export default function Header() {
               <div className="flex items-center cursor-pointer">
                 <img 
                   src="/attached_assets/tigon-logo.png" 
-                  alt="TIGON Batteries Logo" 
+                  alt="Low Speed Vehicle Batteries Logo" 
                   className="h-16 w-auto mr-3"
                 />
                 <div className="text-2xl font-bold text-tigon-red">
-                  TIGON <span className="text-tigon-green">Batteries</span>
+                  LSV <span className="text-tigon-green">Batteries</span>
                 </div>
               </div>
             </Link>
@@ -116,7 +116,7 @@ export default function Header() {
                         className="flex items-center justify-center bg-tigon-green text-white px-4 py-3 rounded-lg font-semibold"
                       >
                         <Phone className="h-4 w-4 mr-2" />
-                        Call Expert: 1-844-888-7732
+                        Call LSV Battery Expert: 1-844-888-7732
                       </a>
                     </div>
                   </div>

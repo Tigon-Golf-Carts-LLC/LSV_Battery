@@ -12,18 +12,18 @@ export default function Footer() {
             <div className="flex items-center mb-4">
               <img 
                 src="/attached_assets/tigon-logo.png" 
-                alt="TIGON Batteries Logo" 
+                alt="Low Speed Vehicle Batteries Logo" 
                 className="w-auto mr-3"
                 style={{ height: '60px' }}
               />
               <div className="text-2xl font-bold text-tigon-red">
-                TIGON <span className="text-tigon-green">Batteries</span>
+                LSV <span className="text-tigon-green">Batteries</span>
               </div>
             </div>
             <p className="text-gray-300 mb-6">
-              TIGON Batteries specializes in Golf Cart Batteries, Low Speed Vehicle (LSV) Batteries, 
+              Low Speed Vehicle Batteries specializes in premium LSV Batteries, Golf Cart Batteries, 
               Neighborhood Electric Vehicle (NEV) Batteries, and Medium Speed Vehicle (MSV) Batteries. 
-              Trusted by over 10,000 customers nationwide.
+              Trusted by over 10,000 customers nationwide for quality low speed vehicle battery solutions.
             </p>
             
             {/* Footer Phone CTA */}
@@ -201,7 +201,7 @@ export default function Footer() {
         <div className="border-t border-gray-800 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-gray-400 text-sm">
-              © 2025 TIGON Batteries. All rights reserved. Golf Cart Batteries, LSV, NEV & MSV Battery Specialists.
+              © 2025 Low Speed Vehicle Batteries. All rights reserved. LSV, Golf Cart, NEV & MSV Battery Specialists.
             </div>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <Link href="/privacy">
@@ -231,7 +231,7 @@ export default function Footer() {
           className="flex items-center justify-center text-white font-bold text-lg"
         >
           <Phone className="h-5 w-5 mr-2" />
-          Call TIGON Experts: 1-844-888-7732
+          Call LSV Battery Experts: 1-844-888-7732
         </a>
       </div>
     </footer>

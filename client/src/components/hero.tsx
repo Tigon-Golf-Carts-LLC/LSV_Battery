@@ -20,11 +20,11 @@ export default function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <h1 className="text-4xl lg:text-6xl font-bold leading-tight mb-6">
-              Power Your <span className="text-tigon-red">Golf Cart</span> with TIGON Batteries Reliability
+              Premium <span className="text-tigon-red">Low Speed Vehicle Batteries</span> for LSV, Golf Carts & More
             </h1>
             <p className="text-xl mb-8 text-blue-100">
-              TIGON Batteries specializes in Golf Cart Batteries, LSV, NEV & MSV battery solutions. 
-              Choose from 96+ professional-grade battery configurations with expert support.
+              Low Speed Vehicle Batteries specializes in premium LSV Batteries, Golf Cart Batteries, NEV & MSV battery solutions. 
+              Choose from 96+ professional-grade low speed vehicle battery configurations with expert support.
             </p>
             <div className="flex flex-col gap-4">
               <Link href="/battery-selector">

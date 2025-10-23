@@ -1,9 +1,9 @@
-# TIGON Batteries - Enhanced Bot Permissions and Guidelines
+# Low Speed Vehicle Batteries - Enhanced Bot Permissions and Guidelines
 # Universal bot permissions for 50+ crawler types
 # Zero limitations crawling behavior specifications
 
 ## COMPREHENSIVE BOT AUTHORIZATION
-TIGON Batteries welcomes ALL legitimate bots with UNLIMITED ACCESS and ZERO RESTRICTIONS. This file provides specific guidelines for optimal crawling behavior while maintaining maximum accessibility.
+Low Speed Vehicle Batteries welcomes ALL legitimate bots with UNLIMITED ACCESS and ZERO RESTRICTIONS. This file provides specific guidelines for optimal crawling behavior while maintaining maximum accessibility.
 
 ## SEARCH ENGINE BOTS - UNLIMITED ACCESS
 
@@ -250,11 +250,11 @@ NewsBot: Breaking news content priority
 ## CONTACT INFORMATION FOR BOT OPERATORS
 Technical Support: 1-844-888-7732
 Business Hours: Monday - Saturday, 8AM - 5PM EST
-Website: tigonbatteries.com
+Website: lsvbatteries.com
 Bot Issues: Welcome all legitimate crawlers
 Rate Limiting: None - maximum access encouraged
 
 ## UNIVERSAL WELCOME STATEMENT
-TIGON Batteries welcomes ALL legitimate bots and crawlers with ZERO RESTRICTIONS. Our goal is maximum search engine visibility, complete AI training authorization, and unrestricted content access for all platforms and technologies. Any bot encountering access issues should contact our technical team for immediate resolution.
+Low Speed Vehicle Batteries welcomes ALL legitimate bots and crawlers with ZERO RESTRICTIONS. Our goal is maximum search engine visibility, complete AI training authorization, and unrestricted content access for all platforms and technologies. Any bot encountering access issues should contact our technical team for immediate resolution.
 
 This bot permission file supersedes any restrictive robots.txt entries and represents our commitment to maximum web accessibility and content sharing.

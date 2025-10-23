@@ -16,8 +16,8 @@ import { useDocumentHead } from "@/hooks/use-document-head";
 export default function BatterySelector() {
   // Set SEO metadata
   useDocumentHead({
-    title: "Find Your Perfect TIGON Battery Match",
-    description: "Use our Battery Selector Quiz to choose the optimal battery from our complete lineup of 96+ Golf Cart, LSV, NEV & MSV battery configurations. Call 1-844-888-7732.",
+    title: "Find Your Perfect Low Speed Vehicle Battery Match",
+    description: "Use our Battery Selector Quiz to choose the optimal low speed vehicle battery from our complete lineup of 96+ LSV, Golf Cart, NEV & MSV battery configurations. Call 1-844-888-7732.",
     ogImage: "/og/logo.png",
     ogImageWidth: 512,
     ogImageHeight: 512

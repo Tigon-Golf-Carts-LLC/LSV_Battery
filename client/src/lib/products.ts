@@ -343,7 +343,7 @@ export const ProductUtils = {
       .replace('flooded-lead-acid', 'flooded')
       .replace('lithium-ion-lifepo4', 'lithium');
     
-    return `tigon-${series.toLowerCase()}-${categorySlug}-${techSlug}`;
+    return `lsv-${series.toLowerCase()}-${categorySlug}-${techSlug}`;
   },
 
   extractVoltageFromSpecs: (product: Product): number => {
@@ -422,11 +422,13 @@ export const PRODUCT_CONSTANTS = {
   PHONE_NUMBER: "1-844-888-7732",
   
   SEO_KEYWORDS: [
-    "TIGON Batteries",
-    "Golf Cart Batteries", 
+    "Low Speed Vehicle Batteries",
     "LSV Batteries",
+    "Golf Cart Batteries", 
     "NEV Batteries",
-    "MSV Batteries"
+    "MSV Batteries",
+    "Low Speed Vehicle Battery",
+    "LSV Battery Solutions"
   ]
 };
 

@@ -105,7 +105,7 @@ export default function ShoppingCartComponent() {
             <div className="flex-1 flex flex-col items-center justify-center text-center">
               <ShoppingBag className="h-16 w-16 text-gray-300 mb-4" />
               <h3 className="text-lg font-semibold text-gray-900 mb-2">Your cart is empty</h3>
-              <p className="text-gray-500 mb-6">Add some TIGON batteries to get started</p>
+              <p className="text-gray-500 mb-6">Add some Low Speed Vehicle Batteries to get started</p>
               <Button onClick={closeCart} className="bg-tigon-red text-white hover:bg-blue-700">
                 Continue Shopping
               </Button>

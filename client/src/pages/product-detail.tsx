@@ -32,9 +32,9 @@ export default function ProductDetail() {
   // Set SEO metadata - must be called unconditionally (Rules of Hooks)
   const title = product ? product.name : error ? "Product Not Found" : "Loading...";
   const description = product 
-    ? `${product.name} - Premium ${product.technology} battery from TIGON. Professional grade battery solution for ${product.category}. Call 1-844-888-7732.`
+    ? `${product.name} - Premium ${product.technology} battery from Low Speed Vehicle Batteries. Professional grade battery solution for ${product.category}. Call 1-844-888-7732.`
     : error 
-    ? "The battery you're looking for doesn't exist or may have been discontinued. Browse our complete catalog of TIGON batteries. Call 1-844-888-7732."
+    ? "The battery you're looking for doesn't exist or may have been discontinued. Browse our complete catalog of Low Speed Vehicle Batteries. Call 1-844-888-7732."
     : "Loading product details...";
   
   useDocumentHead({

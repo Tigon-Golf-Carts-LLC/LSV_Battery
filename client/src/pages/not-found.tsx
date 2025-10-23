@@ -6,7 +6,7 @@ export default function NotFound() {
   // Set SEO metadata
   useDocumentHead({
     title: "404 Page Not Found",
-    description: "The page you're looking for doesn't exist. Browse our complete catalog of TIGON Golf Cart Batteries, LSV, NEV & MSV solutions. Call 1-844-888-7732.",
+    description: "The page you're looking for doesn't exist. Browse our complete catalog of Low Speed Vehicle Batteries, LSV Batteries, Golf Cart Batteries, NEV & MSV solutions. Call 1-844-888-7732.",
     ogImage: "/og/logo.png",
     ogImageWidth: 512,
     ogImageHeight: 512

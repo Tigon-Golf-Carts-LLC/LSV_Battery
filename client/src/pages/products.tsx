@@ -106,16 +106,16 @@ export default function Products() {
   }, [allProducts]);
 
   const pageTitle = category 
-    ? `${categoryMap[category]} by TIGON - 6V, 8V, 12V Deep Cycle Battery Solutions`
-    : "TIGON Batteries - Complete Golf Cart, LSV, NEV & MSV Battery Catalog";
+    ? `${categoryMap[category]} - Premium 6V, 8V, 12V Deep Cycle Battery Solutions`
+    : "Low Speed Vehicle Batteries - Complete LSV, Golf Cart, NEV & MSV Battery Catalog";
 
   const pageDescription = category
-    ? `Premium ${categoryMap[category]} from TIGON Batteries. Flooded, AGM, Gel & Lithium options. Expert support for all battery needs. Call 1-844-888-7732`
-    : "Browse TIGON Batteries complete catalog of Golf Cart Batteries, LSV, NEV & MSV solutions. 96+ configurations available. Call 1-844-888-7732";
+    ? `Premium ${categoryMap[category]} from Low Speed Vehicle Batteries. Flooded, AGM, Gel & Lithium options. Expert support for all battery needs. Call 1-844-888-7732`
+    : "Browse Low Speed Vehicle Batteries complete catalog of LSV Batteries, Golf Cart Batteries, NEV & MSV solutions. 96+ configurations available. Call 1-844-888-7732";
 
   const displayTitle = category 
     ? categoryMap[category] 
-    : "TIGON Batteries Complete Catalog";
+    : "Low Speed Vehicle Batteries Complete Catalog";
 
   // Set SEO metadata
   useDocumentHead({
@@ -158,7 +158,7 @@ export default function Products() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="text-center">
             <h1 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-              {category ? categoryMap[category] : "TIGON Batteries Complete Catalog"}
+              {category ? categoryMap[category] : "Low Speed Vehicle Batteries Complete Catalog"}
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
               {pageDescription}

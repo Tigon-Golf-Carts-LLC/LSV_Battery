@@ -11,8 +11,8 @@ import { useDocumentHead } from "@/hooks/use-document-head";
 export default function BatteryGuide() {
   // Set SEO metadata
   useDocumentHead({
-    title: "Complete TIGON Batteries Guide 2025",
-    description: "Everything you need to know about Golf Cart Batteries, voltage configurations, technology options, and maintenance from TIGON Batteries experts. Call 1-844-888-7732.",
+    title: "Complete Low Speed Vehicle Batteries Guide 2025",
+    description: "Everything you need to know about Low Speed Vehicle Batteries, LSV Batteries, Golf Cart Batteries, voltage configurations, technology options, and maintenance from our experts. Call 1-844-888-7732.",
     ogImage: "/og/logo.png",
     ogImageWidth: 512,
     ogImageHeight: 512

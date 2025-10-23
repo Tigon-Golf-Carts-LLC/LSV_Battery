@@ -33,8 +33,8 @@ type QuoteFormData = z.infer<typeof quoteFormSchema>;
 export default function Contact() {
   // Set SEO metadata
   useDocumentHead({
-    title: "Contact TIGON Battery Experts",
-    description: "Get expert guidance on Golf Cart Batteries, LSV, NEV & MSV solutions from TIGON specialists. Our team is ready to help you choose from 96+ battery configurations. Call 1-844-888-7732.",
+    title: "Contact Low Speed Vehicle Battery Experts",
+    description: "Get expert guidance on Low Speed Vehicle Batteries, LSV Batteries, Golf Cart Batteries, NEV & MSV solutions from our specialists. Our team is ready to help you choose from 96+ battery configurations. Call 1-844-888-7732.",
     ogImage: "/og/logo.png",
     ogImageWidth: 512,
     ogImageHeight: 512
@@ -65,7 +65,7 @@ export default function Contact() {
       setFormSubmitted(true);
       toast({
         title: "Quote request submitted!",
-        description: "Our TIGON battery experts will contact you within 24 hours.",
+        description: "Our Low Speed Vehicle Battery experts will contact you within 24 hours.",
       });
     },
     onError: () => {
@@ -85,7 +85,7 @@ export default function Contact() {
     {
       icon: Phone,
       title: "Call Our Battery Experts",
-      description: "Speak directly with TIGON battery specialists for immediate assistance",
+      description: "Speak directly with Low Speed Vehicle Battery specialists for immediate assistance",
       contact: "1-844-888-7732",
       link: "tel:1-844-888-7732",
       hours: "Monday - Friday: 8AM - 6PM EST",
@@ -95,14 +95,14 @@ export default function Contact() {
       icon: Mail,
       title: "Email Support",
       description: "Send us your detailed questions and requirements",
-      contact: "experts@tigonbatteries.com",
-      link: "mailto:experts@tigonbatteries.com",
+      contact: "experts@lsvbatteries.com",
+      link: "mailto:experts@lsvbatteries.com",
       hours: "Response within 24 hours"
     },
     {
       icon: MessageSquare,
       title: "Live Chat",
-      description: "Get instant answers to your TIGON battery questions",
+      description: "Get instant answers to your Low Speed Vehicle Battery questions",
       contact: "Available on website",
       link: "#",
       hours: "Monday - Friday: 8AM - 6PM EST"

@@ -17,7 +17,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
     return (
       <Card className="p-12 text-center">
         <h3 className="text-lg font-semibold text-gray-900 mb-2">No Products to Compare</h3>
-        <p className="text-gray-600">Add products to start comparing TIGON battery specifications.</p>
+        <p className="text-gray-600">Add products to start comparing Low Speed Vehicle Battery specifications.</p>
       </Card>
     );
   }
@@ -270,7 +270,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
       <Card className="bg-tigon-red text-white">
         <CardContent className="p-6 text-center">
           <h3 className="text-xl font-bold mb-4">
-            Need Help Choosing Between These TIGON Batteries?
+            Need Help Choosing Between These Low Speed Vehicle Batteries?
           </h3>
           <p className="mb-6 text-blue-100">
             Our battery experts can help you select the best option based on your specific 
@@ -280,7 +280,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
             <a href="tel:1-844-888-7732">
               <Button size="lg" className="bg-tigon-orange text-white hover:bg-orange-600">
                 <Phone className="h-5 w-5 mr-2" />
-                Call TIGON Experts: 1-844-888-7732
+                Call LSV Battery Experts: 1-844-888-7732
               </Button>
             </a>
             <Button size="lg" variant="outline" className="bg-white text-tigon-red hover:bg-gray-100">

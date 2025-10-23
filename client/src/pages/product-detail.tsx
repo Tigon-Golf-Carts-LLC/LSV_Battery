@@ -168,7 +168,7 @@ export default function ProductDetail() {
             <Card className="overflow-hidden">
               <div className="relative">
                 <img 
-                  src="/attached_assets/tigon-logo.png"
+                  src="/attached_assets/TIGON BATTERIES TRANS BG_1755534409586.png"
                   alt={product.altText}
                   className="w-full h-96 object-contain bg-gray-50"
                 />

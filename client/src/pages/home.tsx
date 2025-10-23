@@ -34,7 +34,7 @@ export default function Home() {
       name: "Golf Cart Batteries",
       slug: "golf-cart",
       description: "Premium Golf Cart Batteries for reliable performance on the course. 6V, 8V & 12V configurations available.",
-      image: "/attached_assets/tigon-logo.png",
+      image: "/attached_assets/TIGON BATTERIES TRANS BG_1755534409586.png",
       icon: "🏌️",
       count: 24
     },
@@ -42,7 +42,7 @@ export default function Home() {
       name: "LSV Batteries",
       slug: "lsv",
       description: "Premium Low Speed Vehicle (LSV) Batteries designed for neighborhood transportation and utility applications. Industry-leading LSV battery solutions.",
-      image: "/attached_assets/tigon-logo.png",
+      image: "/attached_assets/TIGON BATTERIES TRANS BG_1755534409586.png",
       icon: "🚗",
       count: 24
     },
@@ -50,7 +50,7 @@ export default function Home() {
       name: "NEV Batteries",
       slug: "nev",
       description: "Neighborhood Electric Vehicle (NEV) Batteries meeting DOT regulations for street-legal operation.",
-      image: "/attached_assets/tigon-logo.png",
+      image: "/attached_assets/TIGON BATTERIES TRANS BG_1755534409586.png",
       icon: "🏠",
       count: 24
     },
@@ -58,7 +58,7 @@ export default function Home() {
       name: "MSV Batteries",
       slug: "msv",
       description: "Medium Speed Vehicle (MSV) Batteries for enhanced performance and extended range applications.",
-      image: "/attached_assets/tigon-logo.png",
+      image: "/attached_assets/TIGON BATTERIES TRANS BG_1755534409586.png",
       icon: "⚡",
       count: 24
     }
@@ -133,21 +133,21 @@ export default function Home() {
       description: "Everything you need to know about Low Speed Vehicle Batteries: voltage configurations, LSV battery options, maintenance tips and installation.",
       readTime: "5 min read",
       category: "GUIDE",
-      image: "/attached_assets/tigon-logo.png"
+      image: "/attached_assets/TIGON BATTERIES TRANS BG_1755534409586.png"
     },
     {
       title: "Understanding Battery Technologies",
       description: "Compare Flooded Lead-Acid, AGM, Gel and Lithium technologies. Low Speed Vehicle Batteries explains pros, cons and best applications.",
       readTime: "8 min read",
       category: "TECHNICAL",
-      image: "/attached_assets/tigon-logo.png"
+      image: "/attached_assets/TIGON BATTERIES TRANS BG_1755534409586.png"
     },
     {
       title: "LSV & Golf Cart Battery Requirements",
       description: "Learn the power needs for LSV, Golf Carts, NEV & MSV applications. Low Speed Vehicle Batteries selection guide for each vehicle type.",
       readTime: "6 min read",
       category: "VEHICLES",
-      image: "/attached_assets/tigon-logo.png"
+      image: "/attached_assets/TIGON BATTERIES TRANS BG_1755534409586.png"
     }
   ];
 

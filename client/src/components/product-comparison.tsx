@@ -48,7 +48,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
             
             <CardContent className="p-4">
               <img 
-                src="/attached_assets/tigon-logo.png"
+                src="/attached_assets/TIGON BATTERIES TRANS BG_1755534409586.png"
                 alt={product.altText}
                 className="w-full h-32 object-contain rounded mb-3 bg-gray-50"
               />

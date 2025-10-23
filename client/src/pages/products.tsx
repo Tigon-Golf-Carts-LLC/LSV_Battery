@@ -164,7 +164,7 @@ export default function Products() {
               {pageDescription}
             </p>
             <a href="tel:1-844-888-7732">
-              <Button className="bg-tigon-orange text-white px-6 py-3 hover:bg-orange-600">
+              <Button className="bg-tigon-blue text-white px-6 py-3 hover:bg-blue-700">
                 <Phone className="h-4 w-4 mr-2" />
                 Call Battery Experts: 1-844-888-7732
               </Button>
@@ -359,7 +359,7 @@ export default function Products() {
                     Clear All Filters
                   </Button>
                   <a href="tel:1-844-888-7732">
-                    <Button className="bg-tigon-orange text-white hover:bg-orange-600">
+                    <Button className="bg-tigon-blue text-white hover:bg-blue-700">
                       <Phone className="h-4 w-4 mr-2" />
                       Call Expert: 1-844-888-7732
                     </Button>

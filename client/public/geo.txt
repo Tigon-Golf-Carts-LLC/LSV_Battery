@@ -131,7 +131,7 @@ LSV/NEV Applications by State:
 Primary: "[State] golf cart batteries"
 Secondary: "golf cart battery [state]"
 Local: "[state] electric vehicle batteries"
-Specific: "LSV Batteries batteries [state]"
+Specific: "LSV batteries [state]"
 
 Example State Variations:
 - "Florida golf cart batteries"

@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsvbatteries.com/#organization",
+      "name": "Low Speed Vehicle Batteries",
+      "alternateName": "LSV Batteries",
+      "url": "https://lsvbatteries.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://lsvbatteries.com/favicon.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-844-888-7732",
+        "contactType": "customer service",
+        "availableLanguage": "English",
+        "areaServed": "US"
+      },
+      "sameAs": []
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://lsvbatteries.com/#website",
+      "url": "https://lsvbatteries.com",
+      "name": "Low Speed Vehicle Batteries",
+      "description": "Premium Low Speed Vehicle Batteries for LSV, Golf Carts, NEV & MSV. 96+ professional-grade battery configurations with expert support.",
+      "publisher": {
+        "@id": "https://lsvbatteries.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://lsvbatteries.com/products?search={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Store",
+      "name": "Low Speed Vehicle Batteries",
+      "image": "https://lsvbatteries.com/favicon.png",
+      "telephone": "+1-844-888-7732",
+      "url": "https://lsvbatteries.com",
+      "priceRange": "$$",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "Golf Cart Batteries",
+      "description": "Premium Golf Cart Batteries for reliable performance. 6V, 8V & 12V configurations in Flooded, AGM, Gel, and Lithium technologies.",
+      "brand": {
+        "@type": "Brand",
+        "name": "LSV Batteries"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "LSV Batteries",
+      "description": "Premium Low Speed Vehicle (LSV) Batteries designed for neighborhood transportation and utility applications.",
+      "brand": {
+        "@type": "Brand",
+        "name": "LSV Batteries"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What voltage system do I need for my golf cart?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Golf carts typically use 36V (six 6V batteries) or 48V (six 8V batteries or four 12V batteries). Check your cart's specifications or call 1-844-888-7732 for assistance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between Flooded, AGM, and Lithium batteries?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Flooded batteries require maintenance but offer value. AGM batteries are maintenance-free with better performance. Lithium batteries provide longest life and best performance at premium pricing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long will my LSV batteries last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lifespan varies by technology: Flooded (4-6 years), AGM (5-7 years), Gel (5-7 years), Lithium (10+ years). Proper maintenance significantly extends battery life."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -5,12 +5,13 @@
   <!-- Homepage -->
   <url>
     <loc>https://lsvbatteries.com/</loc>
-    <lastmod>2024-08-18</lastmod>
+    <lastmod>2025-10-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://lsvbatteries.com/tigon-logo.png</image:loc>
-      <image:title>Low Speed Vehicle Batteries Logo</image:title>
+      <image:loc>https://lsvbatteries.com/favicon.png</image:loc>
+      <image:title>LSV Batteries - Low Speed Vehicle Batteries Logo</image:title>
+      <image:caption>Premium LSV, Golf Cart, NEV & MSV Battery Solutions</image:caption>
     </image:image>
   </url>
   

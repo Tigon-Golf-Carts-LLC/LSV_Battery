@@ -72,7 +72,7 @@ export default function Header() {
             <div className="flex items-center space-x-4">
               <a 
                 href="tel:1-844-888-7732" 
-                className="hidden sm:flex bg-tigon-green text-white px-4 py-2 rounded-lg font-semibold hover:bg-green-600 transition-colors items-center"
+                className="hidden sm:flex bg-tigon-blue text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors items-center"
               >
                 <Phone className="h-4 w-4 mr-2" />
                 1-844-888-7732
@@ -113,7 +113,7 @@ export default function Header() {
                     <div className="border-t pt-4">
                       <a 
                         href="tel:1-844-888-7732" 
-                        className="flex items-center justify-center bg-tigon-green text-white px-4 py-3 rounded-lg font-semibold"
+                        className="flex items-center justify-center bg-tigon-blue text-white px-4 py-3 rounded-lg font-semibold"
                       >
                         <Phone className="h-4 w-4 mr-2" />
                         Call LSV Battery Expert: 1-844-888-7732

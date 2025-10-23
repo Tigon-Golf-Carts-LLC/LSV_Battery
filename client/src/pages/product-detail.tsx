@@ -191,7 +191,7 @@ export default function ProductDetail() {
             </div>
 
             <div className="mb-6">
-              <div className="text-4xl font-bold text-tigon-red mb-2">
+              <div className="text-4xl font-bold text-tigon-green mb-2">
                 {product.price === "Call for Pricing" ? (
                   <span className="text-3xl">Call for Pricing</span>
                 ) : (

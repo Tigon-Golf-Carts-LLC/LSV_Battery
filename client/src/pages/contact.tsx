@@ -436,7 +436,7 @@ export default function Contact() {
 
                         <p className="text-center text-sm text-gray-600">
                           Or call us directly at{" "}
-                          <a href="tel:1-844-888-7732" className="text-tigon-red font-semibold">
+                          <a href="tel:1-844-888-7732" className="text-tigon-green font-semibold">
                             1-844-888-7732
                           </a>
                         </p>

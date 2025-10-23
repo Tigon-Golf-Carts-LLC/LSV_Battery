@@ -16,8 +16,8 @@ export default function Footer() {
                 className="w-auto mr-3"
                 style={{ height: '60px' }}
               />
-              <div className="text-2xl font-bold text-tigon-red">
-                LSV <span className="text-tigon-green">Batteries</span>
+              <div className="text-2xl font-bold text-tigon-green">
+                LSV <span className="text-white">Batteries</span>
               </div>
             </div>
             <p className="text-gray-300 mb-6">

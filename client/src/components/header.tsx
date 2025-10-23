@@ -49,8 +49,8 @@ export default function Header() {
                   alt="Low Speed Vehicle Batteries Logo" 
                   className="h-16 w-auto mr-3"
                 />
-                <div className="text-2xl font-bold text-tigon-red">
-                  LSV <span className="text-tigon-green">Batteries</span>
+                <div className="text-2xl font-bold text-tigon-green">
+                  LSV <span className="text-gray-900">Batteries</span>
                 </div>
               </div>
             </Link>

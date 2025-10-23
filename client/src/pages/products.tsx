@@ -269,13 +269,13 @@ export default function Products() {
                 <Separator className="my-6" />
 
                 {/* Expert Help CTA */}
-                <div className="bg-tigon-red/10 p-4 rounded-lg text-center">
-                  <h4 className="font-semibold text-tigon-red mb-2">Need Expert Help?</h4>
+                <div className="bg-tigon-green/10 p-4 rounded-lg text-center">
+                  <h4 className="font-semibold text-tigon-green mb-2">Need Expert Help?</h4>
                   <p className="text-sm text-gray-600 mb-3">
                     Talk to our LSV battery specialists for personalized recommendations.
                   </p>
                   <a href="tel:1-844-888-7732">
-                    <Button size="sm" className="bg-tigon-red text-white hover:bg-blue-700 w-full text-xs px-3">
+                    <Button size="sm" className="bg-tigon-blue text-white hover:bg-blue-700 w-full text-xs px-3">
                       <Phone className="h-4 w-4 mr-1" />
                       Call 1-844-888-7732
                     </Button>

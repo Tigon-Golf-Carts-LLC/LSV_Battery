@@ -20,7 +20,7 @@ export default function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <h1 className="text-4xl lg:text-6xl font-bold leading-tight mb-6">
-              Premium <span className="text-tigon-red">Low Speed Vehicle Batteries</span> for LSV, Golf Carts & More
+              Premium <span className="text-tigon-green">Low Speed Vehicle Batteries</span> for LSV, Golf Carts & More
             </h1>
             <p className="text-xl mb-8 text-blue-100">
               Low Speed Vehicle Batteries specializes in premium LSV Batteries, Golf Cart Batteries, NEV & MSV battery solutions. 
@@ -72,7 +72,7 @@ export default function Hero() {
                 </div>
               </div>
               <div className="mt-4 text-center">
-                <div className="text-tigon-red font-semibold">96+ Battery Configurations Available</div>
+                <div className="text-tigon-green font-semibold">96+ Battery Configurations Available</div>
                 <div className="text-blue-100 text-sm">6V • 8V • 12V | Flooded • AGM • Gel • Lithium</div>
               </div>
             </div>

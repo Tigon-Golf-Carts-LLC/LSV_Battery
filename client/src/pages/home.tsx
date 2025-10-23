@@ -185,7 +185,7 @@ export default function Home() {
                   <p className="text-gray-600 mb-4">{category.description}</p>
                   <div className="flex justify-between items-center">
                     <Link href={`/products/${category.slug}`}>
-                      <span className="text-tigon-red font-semibold hover:underline cursor-pointer">
+                      <span className="text-tigon-green font-semibold hover:underline cursor-pointer">
                         View All {category.name} →
                       </span>
                     </Link>
@@ -338,7 +338,7 @@ export default function Home() {
                   <h3 className="text-xl font-bold text-gray-900 mb-3">{article.title}</h3>
                   <p className="text-gray-600 mb-4">{article.description}</p>
                   <Link href="/battery-guide">
-                    <span className="text-tigon-red font-semibold hover:underline flex items-center cursor-pointer">
+                    <span className="text-tigon-green font-semibold hover:underline flex items-center cursor-pointer">
                       Read Guide <span className="ml-2">→</span>
                     </span>
                   </Link>
@@ -402,7 +402,7 @@ export default function Home() {
           <div className="text-center mt-12">
             <Card className="max-w-2xl mx-auto p-8">
               <CardContent className="p-0 text-center">
-                <div className="text-4xl font-bold text-tigon-red mb-2">10,000+</div>
+                <div className="text-4xl font-bold text-tigon-green mb-2">10,000+</div>
                 <div className="text-xl font-semibold text-gray-900 mb-2">Satisfied Customers</div>
                 <div className="text-gray-600 mb-6">Trust Low Speed Vehicle Batteries for LSV, Golf Cart, NEV & MSV solutions nationwide</div>
                 <a href="tel:1-844-888-7732">
@@ -447,19 +447,19 @@ export default function Home() {
 
           <div className="grid md:grid-cols-4 gap-6 text-center">
             <div>
-              <div className="text-2xl font-bold text-tigon-blue">96+</div>
+              <div className="text-2xl font-bold text-tigon-green">96+</div>
               <div className="text-gray-600">Battery Configurations</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-tigon-blue">10,000+</div>
+              <div className="text-2xl font-bold text-tigon-green">10,000+</div>
               <div className="text-gray-600">Happy Customers</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-tigon-blue">24/7</div>
+              <div className="text-2xl font-bold text-tigon-green">24/7</div>
               <div className="text-gray-600">Online Shopping</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-tigon-blue">Fast</div>
+              <div className="text-2xl font-bold text-tigon-green">Fast</div>
               <div className="text-gray-600">Nationwide Shipping</div>
             </div>
           </div>

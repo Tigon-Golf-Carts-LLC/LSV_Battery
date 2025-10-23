@@ -204,7 +204,7 @@ export default function BatteryGuide() {
                 Golf Cart Battery Voltage Guide
               </h2>
               <p className="text-lg text-gray-600 max-w-4xl">
-                Understanding voltage systems is crucial for choosing the right TIGON Batteries 
+                Understanding voltage systems is crucial for choosing the right Low Speed Vehicle Batteries 
                 for your golf cart or electric vehicle. Each voltage has distinct advantages 
                 depending on your specific needs.
               </p>
@@ -284,13 +284,13 @@ export default function BatteryGuide() {
             <Card className="mt-8 p-6 bg-tigon-red text-white">
               <h3 className="text-xl font-bold mb-4">Need Help Choosing the Right Voltage?</h3>
               <p className="mb-4 text-blue-100">
-                Our TIGON battery experts can help you determine the optimal voltage system 
+                Our Low Speed Vehicle Battery experts can help you determine the optimal voltage system 
                 for your specific golf cart or electric vehicle application.
               </p>
               <a href="tel:1-844-888-7732">
                 <Button className="bg-tigon-orange text-white hover:bg-orange-600">
                   <Phone className="h-4 w-4 mr-2" />
-                  Call TIGON Specialists: 1-844-888-7732
+                  Call LSV Battery Specialists: 1-844-888-7732
                 </Button>
               </a>
             </Card>
@@ -303,7 +303,7 @@ export default function BatteryGuide() {
                 Understanding Battery Technologies
               </h2>
               <p className="text-lg text-gray-600 max-w-4xl">
-                TIGON Batteries offers four distinct battery technologies, each with unique 
+                Low Speed Vehicle Batteries offers four distinct battery technologies, each with unique 
                 advantages. Compare Flooded Lead-Acid, AGM, Gel, and Lithium options to 
                 find the perfect match for your needs.
               </p>
@@ -372,10 +372,10 @@ export default function BatteryGuide() {
           <TabsContent value="maintenance" className="mt-8">
             <div className="mb-8">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">
-                TIGON Battery Maintenance Guide
+                Low Speed Vehicle Battery Maintenance Guide
               </h2>
               <p className="text-lg text-gray-600 max-w-4xl">
-                Proper maintenance extends the life of your TIGON Batteries and ensures 
+                Proper maintenance extends the life of your Low Speed Vehicle Batteries and ensures 
                 optimal performance. Follow our expert recommendations for different 
                 battery technologies and maintenance schedules.
               </p>
@@ -462,7 +462,7 @@ export default function BatteryGuide() {
               </h2>
               <p className="text-lg text-gray-600 max-w-4xl">
                 Proper installation is crucial for safety and optimal performance of your 
-                TIGON Batteries. While we recommend professional installation, this guide 
+                Low Speed Vehicle Batteries. While we recommend professional installation, this guide 
                 provides an overview of the process.
               </p>
             </div>
@@ -546,7 +546,7 @@ export default function BatteryGuide() {
         <section className="mt-16">
           <Card className="p-8 text-center bg-gradient-to-r from-tigon-red to-tigon-green text-white">
             <h3 className="text-3xl font-bold mb-4">
-              Ready to Choose Your TIGON Batteries?
+              Ready to Choose Your Low Speed Vehicle Batteries?
             </h3>
             <p className="text-xl mb-6 text-blue-100">
               Our battery experts can help you select the perfect configuration, 

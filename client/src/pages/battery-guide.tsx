@@ -172,7 +172,7 @@ export default function BatteryGuide() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-888-7732">
-                <Button size="lg" className="bg-tigon-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
+                <Button size="lg" className="bg-tigon-blue text-white px-8 py-4 text-lg hover:bg-blue-700">
                   <Phone className="h-5 w-5 mr-2" />
                   Call LSV Battery Experts: 1-844-888-7732
                 </Button>
@@ -288,7 +288,7 @@ export default function BatteryGuide() {
                 for your specific golf cart or electric vehicle application.
               </p>
               <a href="tel:1-844-888-7732">
-                <Button className="bg-tigon-orange text-white hover:bg-orange-600">
+                <Button className="bg-tigon-blue text-white hover:bg-blue-700">
                   <Phone className="h-4 w-4 mr-2" />
                   Call LSV Battery Specialists: 1-844-888-7732
                 </Button>
@@ -522,16 +522,16 @@ export default function BatteryGuide() {
                   </CardContent>
                 </Card>
 
-                <Card className="bg-tigon-orange/10 border-tigon-orange">
+                <Card className="bg-tigon-blue/10 border-tigon-blue">
                   <CardContent className="p-6 text-center">
-                    <Phone className="h-8 w-8 text-tigon-orange mx-auto mb-3" />
+                    <Phone className="h-8 w-8 text-tigon-blue mx-auto mb-3" />
                     <h4 className="font-bold mb-2">Professional Installation Recommended</h4>
                     <p className="text-sm text-gray-600 mb-4">
                       For safety and warranty compliance, we recommend professional 
                       installation by certified technicians.
                     </p>
                     <a href="tel:1-844-888-7732">
-                      <Button className="bg-tigon-orange text-white hover:bg-orange-600">
+                      <Button className="bg-tigon-blue text-white hover:bg-blue-700">
                         Find Installer: 1-844-888-7732
                       </Button>
                     </a>
@@ -554,7 +554,7 @@ export default function BatteryGuide() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-888-7732">
-                <Button size="lg" className="bg-tigon-orange text-white hover:bg-orange-600">
+                <Button size="lg" className="bg-tigon-blue text-white hover:bg-blue-700">
                   <Phone className="h-5 w-5 mr-2" />
                   Call LSV Battery Experts: 1-844-888-7732
                 </Button>

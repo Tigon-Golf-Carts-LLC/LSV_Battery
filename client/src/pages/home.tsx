@@ -69,37 +69,37 @@ export default function Home() {
       icon: Settings,
       title: "96+ Battery Configurations",
       description: "Complete lineup covering every voltage, capacity and technology combination for Golf Cart Batteries and electric vehicles.",
-      color: "tigon-red"
+      color: "tigon-blue"
     },
     {
       icon: Phone,
       title: "Expert Phone Support",
       description: "Talk directly to Low Speed Vehicle Battery specialists. Get personalized advice for your specific LSV, Golf Cart or electric vehicle needs.",
-      color: "tigon-green"
+      color: "tigon-blue"
     },
     {
       icon: Truck,
       title: "Fast Nationwide Shipping",
       description: "Quick delivery of Low Speed Vehicle Batteries across the country. Get your LSV or Golf Cart back on the road faster.",
-      color: "tigon-orange"
+      color: "tigon-blue"
     },
     {
       icon: Shield,
       title: "Industry-Leading Warranty",
       description: "Comprehensive warranty coverage on all Low Speed Vehicle Batteries, Golf Cart Batteries and electric vehicle battery solutions.",
-      color: "tigon-red"
+      color: "tigon-blue"
     },
     {
       icon: GraduationCap,
       title: "Educational Resources",
       description: "Comprehensive guides on Low Speed Vehicle Batteries, Golf Cart Batteries, voltage systems, maintenance and installation from LSV battery experts.",
-      color: "tigon-green"
+      color: "tigon-blue"
     },
     {
       icon: Wrench,
       title: "Professional Installation",
       description: "Expert installation services and detailed guides ensure optimal performance of your Low Speed Vehicle Battery system.",
-      color: "tigon-orange"
+      color: "tigon-blue"
     }
   ];
 
@@ -189,7 +189,7 @@ export default function Home() {
                         View All {category.name} →
                       </span>
                     </Link>
-                    <Badge className="bg-tigon-green text-white">
+                    <Badge className="bg-tigon-blue text-white">
                       {category.count} Models
                     </Badge>
                   </div>
@@ -200,7 +200,7 @@ export default function Home() {
 
           <div className="text-center mt-12">
             <a href="tel:1-844-888-7732">
-              <Button size="lg" className="bg-tigon-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
+              <Button size="lg" className="bg-tigon-blue text-white px-8 py-4 text-lg hover:bg-blue-700">
                 <Phone className="h-5 w-5 mr-2" />
                 Need Help Choosing? Call LSV Battery Experts: 1-844-888-7732
               </Button>
@@ -293,7 +293,7 @@ export default function Home() {
               </Button>
             </Link>
             <a href="tel:1-844-888-7732">
-              <Button size="lg" className="bg-tigon-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
+              <Button size="lg" className="bg-tigon-blue text-white px-8 py-4 text-lg hover:bg-blue-700">
                 <Phone className="h-5 w-5 mr-2" />
                 Questions? Call 1-844-888-7732
               </Button>
@@ -326,9 +326,9 @@ export default function Home() {
                   <div className="flex items-center mb-3">
                     <Badge 
                       className={`text-white mr-2 ${
-                        article.category === 'GUIDE' ? 'bg-tigon-green' :
+                        article.category === 'GUIDE' ? 'bg-tigon-blue' :
                         article.category === 'TECHNICAL' ? 'bg-tigon-red' :
-                        'bg-tigon-orange'
+                        'bg-tigon-blue'
                       }`}
                     >
                       {article.category}
@@ -349,7 +349,7 @@ export default function Home() {
 
           <div className="text-center mt-12">
             <a href="tel:1-844-888-7732">
-              <Button size="lg" className="bg-tigon-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
+              <Button size="lg" className="bg-tigon-blue text-white px-8 py-4 text-lg hover:bg-blue-700">
                 <Phone className="h-5 w-5 mr-2" />
                 Still Have Questions? Call LSV Battery Experts: 1-844-888-7732
               </Button>
@@ -430,7 +430,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-8">
             <a 
               href="tel:1-844-888-7732"
-              className="bg-tigon-orange text-white px-8 py-4 rounded-lg font-bold text-xl hover:bg-orange-600 transition-colors flex items-center"
+              className="bg-tigon-blue text-white px-8 py-4 rounded-lg font-bold text-xl hover:bg-blue-700 transition-colors flex items-center"
             >
               <Phone className="h-6 w-6 mr-3" />
               <div>
@@ -447,19 +447,19 @@ export default function Home() {
 
           <div className="grid md:grid-cols-4 gap-6 text-center">
             <div>
-              <div className="text-2xl font-bold text-tigon-green">96+</div>
+              <div className="text-2xl font-bold text-tigon-blue">96+</div>
               <div className="text-gray-600">Battery Configurations</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-tigon-green">10,000+</div>
+              <div className="text-2xl font-bold text-tigon-blue">10,000+</div>
               <div className="text-gray-600">Happy Customers</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-tigon-green">24/7</div>
+              <div className="text-2xl font-bold text-tigon-blue">24/7</div>
               <div className="text-gray-600">Online Shopping</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-tigon-green">Fast</div>
+              <div className="text-2xl font-bold text-tigon-blue">Fast</div>
               <div className="text-gray-600">Nationwide Shipping</div>
             </div>
           </div>

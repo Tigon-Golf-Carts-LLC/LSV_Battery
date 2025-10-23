@@ -117,7 +117,7 @@ export default function ProductDetail() {
                 <Button>View All Products</Button>
               </Link>
               <a href="tel:1-844-888-7732">
-                <Button className="bg-tigon-orange text-white hover:bg-orange-600">
+                <Button className="bg-tigon-blue text-white hover:bg-blue-700">
                   <Phone className="h-4 w-4 mr-2" />
                   Call 1-844-888-7732
                 </Button>
@@ -244,7 +244,7 @@ export default function ProductDetail() {
 
               <div className="flex flex-col sm:flex-row gap-3">
                 <Button 
-                  className="bg-tigon-orange text-white hover:bg-orange-600 flex-1"
+                  className="bg-tigon-blue text-white hover:bg-blue-700 flex-1"
                   onClick={() => addToCartMutation.mutate()}
                   disabled={!product.inStock || addToCartMutation.isPending || product.price === "Call for Pricing"}
                 >
@@ -275,7 +275,7 @@ export default function ProductDetail() {
                 <span>Fast Shipping</span>
               </div>
               <div className="flex flex-col items-center">
-                <Shield className="h-6 w-6 text-tigon-orange mb-1" />
+                <Shield className="h-6 w-6 text-tigon-blue mb-1" />
                 <span>Warranty Included</span>
               </div>
             </div>
@@ -402,13 +402,13 @@ export default function ProductDetail() {
                   <div className="space-y-6">
                     <div className="grid md:grid-cols-2 gap-6">
                       <div className="text-center p-6 border rounded-lg">
-                        <Phone className="h-8 w-8 text-tigon-orange mx-auto mb-3" />
+                        <Phone className="h-8 w-8 text-tigon-blue mx-auto mb-3" />
                         <h4 className="font-semibold mb-2">Expert Installation Help</h4>
                         <p className="text-sm text-gray-600 mb-3">
                           Get professional guidance for battery installation and setup.
                         </p>
                         <a href="tel:1-844-888-7732">
-                          <Button size="sm" className="bg-tigon-orange text-white hover:bg-orange-600">
+                          <Button size="sm" className="bg-tigon-blue text-white hover:bg-blue-700">
                             Call 1-844-888-7732
                           </Button>
                         </a>
@@ -467,7 +467,7 @@ export default function ProductDetail() {
               and technical questions about {product.name}.
             </p>
             <a href="tel:1-844-888-7732">
-              <Button size="lg" className="bg-tigon-orange text-white hover:bg-orange-600">
+              <Button size="lg" className="bg-tigon-blue text-white hover:bg-blue-700">
                 <Phone className="h-5 w-5 mr-2" />
                 Call LSV Battery Experts: 1-844-888-7732
               </Button>

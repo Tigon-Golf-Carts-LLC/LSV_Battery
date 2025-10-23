@@ -30,7 +30,7 @@ export default function Hero() {
               <Link href="/battery-selector">
                 <Button 
                   size="lg" 
-                  className="bg-tigon-orange text-white px-8 py-4 text-lg hover:bg-orange-600 w-full"
+                  className="bg-tigon-blue text-white px-8 py-4 text-lg hover:bg-blue-700 w-full"
                 >
                   <Search className="h-5 w-5 mr-2" />
                   Find Your Perfect Battery
@@ -57,8 +57,8 @@ export default function Hero() {
                     <Battery className="h-12 w-12 text-tigon-red mx-auto mb-2" />
                     <div className="text-white font-semibold">Golf Cart</div>
                   </div>
-                  <div className="bg-tigon-orange/20 p-4 rounded-lg">
-                    <Truck className="h-12 w-12 text-tigon-orange mx-auto mb-2" />
+                  <div className="bg-tigon-blue/20 p-4 rounded-lg">
+                    <Truck className="h-12 w-12 text-tigon-blue mx-auto mb-2" />
                     <div className="text-white font-semibold">LSV/NEV</div>
                   </div>
                   <div className="bg-tigon-red/20 p-4 rounded-lg">

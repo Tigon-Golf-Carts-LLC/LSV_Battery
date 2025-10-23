@@ -161,7 +161,7 @@ export default function BatterySelector() {
             {!quizCompleted && (
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="tel:1-844-888-7732">
-                  <Button size="lg" className="bg-tigon-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
+                  <Button size="lg" className="bg-tigon-blue text-white px-8 py-4 text-lg hover:bg-blue-700">
                     <Phone className="h-5 w-5 mr-2" />
                     Skip Quiz - Call Expert: 1-844-888-7732
                   </Button>
@@ -197,7 +197,7 @@ export default function BatterySelector() {
             {/* Results Header */}
             <Card className="mb-8 bg-gradient-to-r from-tigon-red to-tigon-green text-white">
               <CardContent className="p-8 text-center">
-                <CheckCircle className="h-16 w-16 mx-auto mb-4 text-tigon-orange" />
+                <CheckCircle className="h-16 w-16 mx-auto mb-4 text-tigon-blue" />
                 <h2 className="text-3xl font-bold mb-4">
                   Your Low Speed Vehicle Battery Recommendations Are Ready!
                 </h2>
@@ -209,7 +209,7 @@ export default function BatterySelector() {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <a href="tel:1-844-888-7732">
-                    <Button size="lg" className="bg-tigon-orange text-white hover:bg-orange-600">
+                    <Button size="lg" className="bg-tigon-blue text-white hover:bg-blue-700">
                       <Phone className="h-5 w-5 mr-2" />
                       Discuss Results: 1-844-888-7732
                     </Button>
@@ -238,7 +238,7 @@ export default function BatterySelector() {
                   {recommendedProducts.map((product, index) => (
                     <div key={product.id} className="relative">
                       {index === 0 && (
-                        <Badge className="absolute -top-2 -right-2 z-10 bg-tigon-orange text-white">
+                        <Badge className="absolute -top-2 -right-2 z-10 bg-tigon-blue text-white">
                           Best Match
                         </Badge>
                       )}
@@ -305,7 +305,7 @@ export default function BatterySelector() {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <a href="tel:1-844-888-7732">
-                    <Button size="lg" className="bg-tigon-orange text-white hover:bg-orange-600">
+                    <Button size="lg" className="bg-tigon-blue text-white hover:bg-blue-700">
                       <Phone className="h-5 w-5 mr-2" />
                       Call LSV Battery Experts: 1-844-888-7732
                     </Button>
@@ -357,15 +357,15 @@ export default function BatterySelector() {
                     </div>
 
                     <div className="text-center">
-                      <div className="bg-tigon-orange/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <ArrowRight className="h-8 w-8 text-tigon-orange" />
+                      <div className="bg-tigon-blue/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <ArrowRight className="h-8 w-8 text-tigon-blue" />
                       </div>
                       <h4 className="font-semibold mb-2">3. Order & Install</h4>
                       <p className="text-sm text-gray-600 mb-3">
                         Place your order and schedule professional installation for optimal performance.
                       </p>
                       <a href="tel:1-844-888-7732">
-                        <Button size="sm" variant="outline" className="border-tigon-orange text-tigon-orange">
+                        <Button size="sm" variant="outline" className="border-tigon-blue text-tigon-blue">
                           Get Quote
                         </Button>
                       </a>
@@ -389,7 +389,7 @@ export default function BatterySelector() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-888-7732">
-                <Button size="lg" className="bg-tigon-orange text-white hover:bg-orange-600">
+                <Button size="lg" className="bg-tigon-blue text-white hover:bg-blue-700">
                   <Phone className="h-5 w-5 mr-2" />
                   Call LSV Battery Experts: 1-844-888-7732
                 </Button>

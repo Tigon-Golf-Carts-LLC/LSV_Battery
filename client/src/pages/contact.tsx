@@ -147,7 +147,7 @@ export default function Contact() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-888-7732">
-                <Button size="lg" className="bg-tigon-orange text-white px-8 py-4 text-lg hover:bg-orange-600">
+                <Button size="lg" className="bg-tigon-blue text-white px-8 py-4 text-lg hover:bg-blue-700">
                   <Phone className="h-5 w-5 mr-2" />
                   Call Now: 1-844-888-7732
                 </Button>
@@ -172,15 +172,15 @@ export default function Contact() {
             {contactMethods.map((method, index) => {
               const Icon = method.icon;
               return (
-                <Card key={index} className={`text-center ${method.primary ? 'ring-2 ring-tigon-orange' : ''}`}>
+                <Card key={index} className={`text-center ${method.primary ? 'ring-2 ring-tigon-blue' : ''}`}>
                   <CardContent className="p-6">
                     {method.primary && (
-                      <Badge className="mb-4 bg-tigon-orange text-white">Recommended</Badge>
+                      <Badge className="mb-4 bg-tigon-blue text-white">Recommended</Badge>
                     )}
                     <div className={`w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 ${
-                      method.primary ? 'bg-tigon-orange/10' : 'bg-tigon-red/10'
+                      method.primary ? 'bg-tigon-blue/10' : 'bg-tigon-blue/10'
                     }`}>
-                      <Icon className={`h-8 w-8 ${method.primary ? 'text-tigon-orange' : 'text-tigon-red'}`} />
+                      <Icon className={`h-8 w-8 ${method.primary ? 'text-tigon-blue' : 'text-tigon-blue'}`} />
                     </div>
                     <h3 className="text-xl font-bold text-gray-900 mb-2">{method.title}</h3>
                     <p className="text-gray-600 mb-4">{method.description}</p>
@@ -188,7 +188,7 @@ export default function Contact() {
                       <a 
                         href={method.link} 
                         className={`font-semibold text-lg ${
-                          method.primary ? 'text-tigon-orange hover:text-orange-600' : 'text-tigon-red hover:text-blue-700'
+                          method.primary ? 'text-tigon-blue hover:text-blue-700' : 'text-tigon-blue hover:text-blue-700'
                         }`}
                       >
                         {method.contact}
@@ -233,13 +233,13 @@ export default function Contact() {
                 </div>
               </div>
 
-              <Card className="mt-8 p-4 bg-tigon-red text-white">
+              <Card className="mt-8 p-4 bg-tigon-blue text-white">
                 <h4 className="font-bold mb-2">Prefer to Talk? Call Us Now!</h4>
                 <p className="text-blue-100 mb-3">
                   Or call us directly at 1-844-888-7732 for immediate assistance.
                 </p>
                 <a href="tel:1-844-888-7732">
-                  <Button className="bg-tigon-orange text-white hover:bg-orange-600">
+                  <Button className="bg-white text-tigon-blue hover:bg-gray-100">
                     <Phone className="h-4 w-4 mr-2" />
                     Call 1-844-888-7732
                   </Button>
@@ -266,7 +266,7 @@ export default function Contact() {
                     <div className="pt-4">
                       <p className="text-sm text-gray-600 mb-3">Need immediate assistance?</p>
                       <a href="tel:1-844-888-7732">
-                        <Button className="bg-tigon-orange text-white hover:bg-orange-600">
+                        <Button className="bg-tigon-blue text-white hover:bg-blue-700">
                           <Phone className="h-4 w-4 mr-2" />
                           Call 1-844-888-7732
                         </Button>
@@ -428,7 +428,7 @@ export default function Contact() {
 
                         <Button 
                           type="submit" 
-                          className="w-full bg-tigon-orange text-white hover:bg-orange-600"
+                          className="w-full bg-tigon-blue text-white hover:bg-blue-700"
                           disabled={submitQuoteMutation.isPending}
                         >
                           {submitQuoteMutation.isPending ? "Submitting..." : "Request Quote"}
@@ -566,7 +566,7 @@ export default function Contact() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-888-7732">
-                <Button size="lg" className="bg-tigon-orange text-white hover:bg-orange-600">
+                <Button size="lg" className="bg-tigon-blue text-white hover:bg-blue-700">
                   <Phone className="h-5 w-5 mr-2" />
                   Call LSV Battery Experts: 1-844-888-7732
                 </Button>

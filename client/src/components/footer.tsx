@@ -27,16 +27,16 @@ export default function Footer() {
             </p>
             
             {/* Footer Phone CTA */}
-            <div className="bg-tigon-orange p-4 rounded-lg">
+            <div className="bg-tigon-blue p-4 rounded-lg">
               <h3 className="font-bold text-lg mb-2">Need Help? Call Our Battery Experts</h3>
               <a 
                 href="tel:1-844-888-7732" 
-                className="text-2xl font-bold hover:text-yellow-200 transition-colors flex items-center"
+                className="text-2xl font-bold hover:text-blue-200 transition-colors flex items-center"
               >
                 <Phone className="h-6 w-6 mr-2" />
                 1-844-888-7732
               </a>
-              <p className="text-sm text-orange-100 mt-1">Monday - Saturday: 8AM - 5PM EST</p>
+              <p className="text-sm text-blue-100 mt-1">Monday - Saturday: 8AM - 5PM EST</p>
             </div>
           </div>
 
@@ -152,7 +152,7 @@ export default function Footer() {
               <li>
                 <a 
                   href="tel:1-844-888-7732" 
-                  className="hover:text-tigon-orange transition-colors font-semibold flex items-center"
+                  className="hover:text-tigon-blue transition-colors font-semibold flex items-center"
                 >
                   <Phone className="h-4 w-4 mr-1" />
                   1-844-888-7732
@@ -225,7 +225,7 @@ export default function Footer() {
       </div>
 
       {/* Sticky Mobile Contact Bar */}
-      <div className="fixed bottom-0 left-0 right-0 bg-tigon-orange p-4 shadow-lg md:hidden z-50">
+      <div className="fixed bottom-0 left-0 right-0 bg-tigon-blue p-4 shadow-lg md:hidden z-50">
         <a 
           href="tel:1-844-888-7732" 
           className="flex items-center justify-center text-white font-bold text-lg"

@@ -58,7 +58,7 @@ export default function ProductCard({ product, showBestSeller = false }: Product
           className="w-full h-48 object-contain bg-gray-50" 
         />
         {showBestSeller && (
-          <Badge className="absolute top-4 left-4 bg-tigon-green text-white">
+          <Badge className="absolute top-4 left-4 bg-tigon-blue text-white">
             Best Seller
           </Badge>
         )}
@@ -94,14 +94,14 @@ export default function ProductCard({ product, showBestSeller = false }: Product
               `$${product.price}`
             )}
           </div>
-          <Badge variant={product.inStock ? "default" : "destructive"} className="bg-tigon-green">
+          <Badge variant={product.inStock ? "default" : "destructive"} className="bg-tigon-blue">
             {product.inStock ? "In Stock" : "Out of Stock"}
           </Badge>
         </div>
 
         <div className="space-y-2">
           <Button 
-            className="w-full bg-tigon-orange text-white hover:bg-orange-600"
+            className="w-full bg-tigon-blue text-white hover:bg-blue-700"
             onClick={() => addToCartMutation.mutate(product.id)}
             disabled={!product.inStock || addToCartMutation.isPending || product.price === "Call for Pricing"}
           >

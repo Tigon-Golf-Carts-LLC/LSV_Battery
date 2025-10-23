@@ -175,7 +175,7 @@ export default function ShoppingCartComponent() {
                 <Separator />
 
                 <div className="space-y-2">
-                  <Button className="w-full bg-tigon-orange text-white hover:bg-orange-600">
+                  <Button className="w-full bg-tigon-blue text-white hover:bg-blue-700">
                     Request Quote
                   </Button>
                   <a href="tel:1-844-888-7732" className="block">

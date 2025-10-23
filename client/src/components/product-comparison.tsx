@@ -63,7 +63,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
               <div className="space-y-2">
                 <Button 
                   size="sm" 
-                  className="w-full bg-tigon-orange text-white hover:bg-orange-600"
+                  className="w-full bg-tigon-blue text-white hover:bg-blue-700"
                   onClick={() => onAddToCart(product.id)}
                 >
                   <ShoppingCart className="h-3 w-3 mr-1" />
@@ -278,7 +278,7 @@ export default function ProductComparison({ products, onRemoveProduct, onAddToCa
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="tel:1-844-888-7732">
-              <Button size="lg" className="bg-tigon-orange text-white hover:bg-orange-600">
+              <Button size="lg" className="bg-tigon-blue text-white hover:bg-blue-700">
                 <Phone className="h-5 w-5 mr-2" />
                 Call LSV Battery Experts: 1-844-888-7732
               </Button>

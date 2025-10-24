@@ -113,6 +113,23 @@
 
   body {
     @apply font-sans antialiased bg-background text-foreground;
+    /* Prevent text size adjustment on orientation change */
+    -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  /* Better mobile scrolling */
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  /* Prevent layout shift */
+  img {
+    max-width: 100%;
+    height: auto;
   }
 }
 
@@ -193,4 +210,58 @@
 
 .hover\:text-tigon-orange:hover {
   color: var(--tigon-orange);
+}
+
+/* Mobile-First Responsive Utilities */
+@media (max-width: 640px) {
+  /* Disable hover effects on mobile to prevent sticky states */
+  .card-hover:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  
+  /* Better mobile touch targets */
+  button, a[role="button"], [role="button"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Safe area for mobile devices with notches */
+.safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.safe-area-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Prevent horizontal overflow on mobile */
+* {
+  box-sizing: border-box;
+}
+
+/* Mobile-optimized container spacing */
+@media (max-width: 640px) {
+  .max-w-7xl {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Responsive typography scaling */
+h1 {
+  font-size: clamp(1.5rem, 5vw, 3.75rem);
+}
+
+h2 {
+  font-size: clamp(1.25rem, 4vw, 3rem);
+}
+
+h3 {
+  font-size: clamp(1.125rem, 3vw, 2.25rem);
+}
+
+p {
+  font-size: clamp(0.875rem, 2vw, 1rem);
 }

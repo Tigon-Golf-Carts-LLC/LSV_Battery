@@ -158,38 +158,39 @@ export default function Home() {
       <Hero />
 
       {/* Product Categories Section */}
-      <section className="py-16 bg-white">
+      <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+          <div className="text-center mb-8 sm:mb-12">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-3 sm:mb-4">
               Low Speed Vehicle Batteries for Every Electric Vehicle
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-base sm:text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto px-2">
               From premium LSV Batteries to Golf Cart Batteries and specialized NEV & MSV solutions, Low Speed Vehicle Batteries offers the complete lineup for all your electric vehicle needs.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {categories.map((category) => (
               <Card key={category.slug} className="card-hover overflow-hidden border-2 border-transparent hover:border-tigon-red">
                 <img 
                   src={category.image}
                   alt={`${category.name} by Low Speed Vehicle Batteries`}
-                  className="w-full h-48 object-contain bg-gray-50" 
+                  className="w-full h-40 sm:h-48 object-contain bg-gray-50" 
+                  data-testid={`img-category-${category.slug}`}
                 />
-                <CardContent className="p-6">
+                <CardContent className="p-4 sm:p-6">
                   <div className="flex items-center mb-3">
-                    <span className="text-2xl mr-3">{category.icon}</span>
-                    <h3 className="text-xl font-bold text-gray-900">{category.name}</h3>
+                    <span className="text-xl sm:text-2xl mr-2 sm:mr-3">{category.icon}</span>
+                    <h3 className="text-lg sm:text-xl font-bold text-gray-900">{category.name}</h3>
                   </div>
-                  <p className="text-gray-600 mb-4">{category.description}</p>
-                  <div className="flex justify-between items-center">
+                  <p className="text-sm sm:text-base text-gray-600 mb-4">{category.description}</p>
+                  <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-0">
                     <Link href={`/products/${category.slug}`}>
-                      <span className="text-tigon-green font-semibold hover:underline cursor-pointer">
+                      <span className="text-tigon-green font-semibold hover:underline cursor-pointer text-sm sm:text-base min-h-[44px] flex items-center" data-testid={`link-category-${category.slug}`}>
                         View All {category.name} →
                       </span>
                     </Link>
-                    <Badge className="bg-tigon-blue text-white">
+                    <Badge className="bg-tigon-blue text-white text-xs sm:text-sm">
                       {category.count} Models
                     </Badge>
                   </div>
@@ -198,11 +199,11 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="text-center mt-12">
-            <a href="tel:1-844-888-7732">
-              <Button size="lg" className="bg-tigon-blue text-white px-8 py-4 text-lg hover:bg-blue-700">
-                <Phone className="h-5 w-5 mr-2" />
-                Need Help Choosing? Call LSV Battery Experts: 1-844-888-7732
+          <div className="text-center mt-8 sm:mt-12">
+            <a href="tel:1-844-888-7732" className="inline-block w-full sm:w-auto">
+              <Button size="lg" className="bg-tigon-blue text-white px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg hover:bg-blue-700 w-full sm:w-auto min-h-[56px]" data-testid="button-help-choosing">
+                <Phone className="h-5 w-5 mr-2 flex-shrink-0" />
+                <span className="text-sm sm:text-base lg:text-lg">Need Help? Call: 1-844-888-7732</span>
               </Button>
             </a>
           </div>
@@ -210,13 +211,13 @@ export default function Home() {
       </section>
 
       {/* Battery Selector Section */}
-      <section className="py-16 bg-gray-100">
+      <section className="py-12 sm:py-16 bg-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+          <div className="text-center mb-8 sm:mb-12">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-3 sm:mb-4">
               Find Your Perfect Low Speed Vehicle Battery Match
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-base sm:text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto px-2">
               Our Battery Selector Quiz helps you choose the optimal low speed vehicle battery from our complete lineup of 96+ LSV, Golf Cart, NEV & MSV battery configurations.
             </p>
           </div>
@@ -226,18 +227,18 @@ export default function Home() {
       </section>
 
       {/* Why Choose Low Speed Vehicle Batteries Section */}
-      <section className="py-16 bg-white">
+      <section className="py-12 sm:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+          <div className="text-center mb-12 sm:mb-16">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-3 sm:mb-4">
               Why LSV & Golf Cart Owners Choose Low Speed Vehicle Batteries
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-base sm:text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto px-2">
               Over 10,000 customers trust Low Speed Vehicle Batteries for reliable LSV, Golf Cart, NEV & MSV power solutions. Here's why we're the industry leader.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {benefits.map((benefit, index) => {
               const Icon = benefit.icon;
               return (
@@ -275,7 +276,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {featuredProducts.map((product, index) => (
               <ProductCard 
                 key={product.id} 
@@ -285,17 +286,17 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="text-center mt-12 flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/products">
-              <Button size="lg" className="bg-tigon-red text-white px-8 py-4 text-lg hover:bg-blue-700">
-                <Settings className="h-5 w-5 mr-2" />
-                View All 96+ Battery Models
+          <div className="text-center mt-8 sm:mt-12 flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
+            <Link href="/products" className="w-full sm:w-auto">
+              <Button size="lg" className="bg-tigon-red text-white px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg hover:bg-blue-700 w-full sm:w-auto min-h-[56px]" data-testid="button-view-all">
+                <Settings className="h-5 w-5 mr-2 flex-shrink-0" />
+                <span>View All 96+ Models</span>
               </Button>
             </Link>
-            <a href="tel:1-844-888-7732">
-              <Button size="lg" className="bg-tigon-blue text-white px-8 py-4 text-lg hover:bg-blue-700">
-                <Phone className="h-5 w-5 mr-2" />
-                Questions? Call 1-844-888-7732
+            <a href="tel:1-844-888-7732" className="w-full sm:w-auto">
+              <Button size="lg" className="bg-tigon-blue text-white px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg hover:bg-blue-700 w-full sm:w-auto min-h-[56px]" data-testid="button-questions">
+                <Phone className="h-5 w-5 mr-2 flex-shrink-0" />
+                <span>Questions? Call Now</span>
               </Button>
             </a>
           </div>
@@ -427,25 +428,26 @@ export default function Home() {
             Get expert advice on Low Speed Vehicle Batteries, LSV Batteries, Golf Cart Batteries, NEV & MSV solutions. Our battery specialists are standing by to help you choose from our complete lineup of 96+ configurations.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-8">
+          <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center mb-8">
             <a 
               href="tel:1-844-888-7732"
-              className="bg-tigon-blue text-white px-8 py-4 rounded-lg font-bold text-xl hover:bg-blue-700 transition-colors flex items-center"
+              className="bg-tigon-blue text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-bold text-lg sm:text-xl hover:bg-blue-700 transition-colors flex items-center w-full sm:w-auto justify-center min-h-[64px]"
+              data-testid="button-final-cta"
             >
-              <Phone className="h-6 w-6 mr-3" />
-              <div>
-                <div>Call Battery Experts</div>
-                <div className="text-lg font-normal">1-844-888-7732</div>
+              <Phone className="h-5 w-5 sm:h-6 sm:w-6 mr-2 sm:mr-3 flex-shrink-0" />
+              <div className="text-left">
+                <div className="text-base sm:text-lg">Call Battery Experts</div>
+                <div className="text-sm sm:text-base font-normal">1-844-888-7732</div>
               </div>
             </a>
             
-            <div className="text-gray-600">
-              <div className="text-lg font-semibold">Monday - Saturday</div>
-              <div>8AM - 5PM EST</div>
+            <div className="text-gray-600 text-center sm:text-left">
+              <div className="text-base sm:text-lg font-semibold">Monday - Saturday</div>
+              <div className="text-sm sm:text-base">8AM - 5PM EST</div>
             </div>
           </div>
 
-          <div className="grid md:grid-cols-4 gap-6 text-center">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 text-center">
             <div>
               <div className="text-2xl font-bold text-tigon-green">96+</div>
               <div className="text-gray-600">Battery Configurations</div>
